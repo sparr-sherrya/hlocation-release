@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": 36,
-  "issuedAtEpochSeconds": 1795143411,
-  "refreshAfterEpochSeconds": 1795229811,
-  "staleAfterEpochSeconds": 1795748211,
+  "revision": 37,
+  "issuedAtEpochSeconds": 1795402781,
+  "refreshAfterEpochSeconds": 1795489181,
+  "staleAfterEpochSeconds": 1796007581,
   "repository": {
     "owner": "sparr-sherrya",
     "repo": "hlocation-release",
