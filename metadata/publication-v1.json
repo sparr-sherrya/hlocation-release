@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtEpochSeconds": 1795402781,
+  "generatedAtEpochSeconds": 1795747678,
   "repository": {
     "owner": "sparr-sherrya",
     "repo": "hlocation-release",
@@ -8,8 +8,8 @@
   },
   "counters": {
     "keyringRevision": 3,
-    "directoryRevision": 37,
-    "licenseSequence": 34
+    "directoryRevision": 38,
+    "licenseSequence": 35
   },
   "signingKeys": {
     "root": {
@@ -26,10 +26,10 @@
     }
   },
   "artifacts": {
-    "distribution/endpoint-directory-v1.json": "2a32b436bd069ce76be80930f59ed89f8a773c3cdcc7aa0eefa0fd32d74fa4cd",
-    "distribution/endpoint-directory-v1.source.json": "da4df834fb68a6061be8366fb6c14d1992f318cad6c6512bb6217533d9ab87a3",
-    "license/hlocation-license-v1.json": "54bec60de91ab619b70df44edfb6bbfde2334c9c1fd4ee88aece20202c2cc040",
-    "license/hlocation-license-v1.source.json": "e069600fd92cf19ee525537ed2f9cb6f23045137805ad6bfc6ec5930910c1207",
+    "distribution/endpoint-directory-v1.json": "b4107c68c832e1eabc141e48fa8fb886db68c9be688fb9b783ed6b3d75202399",
+    "distribution/endpoint-directory-v1.source.json": "71efc4404b7f2d2377dd20e749fe40295770fe9ea7c3c5f9b17dbb71f7302f67",
+    "license/hlocation-license-v1.json": "a04f2ba81d3056826a69bb064ab9fb907e9f54ae9df50d7c250d60c4dcc07552",
+    "license/hlocation-license-v1.source.json": "aedbf7dba227ed3ae10458a24dd8bd3c1e0545daaac7ad5b918687da2b1411a5",
     "trust/keyring-v1.json": "00f77829ca1be87f415835146ab884457125b8f05db1b45a2bcbd9921eae76a3",
     "trust/keyring-v1.source.json": "e29dc6efff9f2914d0adf30c9e6a5776b83c64f566a271e422724bda555a26d2"
   }
